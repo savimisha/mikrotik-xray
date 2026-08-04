@@ -94,7 +94,7 @@ cat <<EOF > config_xray.json
         fi)
         "security": "reality",
         "realitySettings": {
-          "fingerprint": "random",
+          "fingerprint": "$FINGERPRINT",
           "serverName": "$SNI",
           "publicKey": "$PBK",
           "shortId": "$SID"

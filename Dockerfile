@@ -2,8 +2,10 @@ FROM alpine:latest AS build
 
 ARG TARGETPLATFORM
 
-ARG XRAY_ARM="https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-arm32-v7a.zip"
-ARG XRAY_ARM64="https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-arm64-v8a.zip"
+ARG XRAY_ARM="https://github.com/XTLS/Xray-core/releases/download/v26.7.28/Xray-linux-arm32-v7a.zip"
+ARG XRAY_ARM64="https://github.com/XTLS/Xray-core/releases/download/v26.7.28/Xray-linux-arm64-v8a.zip"
+#ARG XRAY_ARM="https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-arm32-v7a.zip"
+#ARG XRAY_ARM64="https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-arm64-v8a.zip"
 ARG HEV_SOCKS5_ARM="https://github.com/heiher/hev-socks5-tunnel/releases/latest/download/hev-socks5-tunnel-linux-arm32v7"
 ARG HEV_SOCKS5_ARM64="https://github.com/heiher/hev-socks5-tunnel/releases/latest/download/hev-socks5-tunnel-linux-arm64"
 
