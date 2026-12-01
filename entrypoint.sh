@@ -74,7 +74,7 @@ cat <<EOF > config_xray.json
             "users": [
               {
                 "id": "$USER_ID",
-                "encryption": "none",
+                "encryption": "$VLESS_ENCRYPTION",
                 $(if [ -z $XHTTP_PATH ]; then
                   echo "\"flow\": \"xtls-rprx-vision\""
                 else
