@@ -67,23 +67,15 @@ cat <<EOF > config_xray.json
       "tag": "proxy",
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "$SERVER_ADDRESS",
-            "port": $SERVER_PORT,
-            "users": [
-              {
-                "id": "$USER_ID",
-                "encryption": "$VLESS_ENCRYPTION",
-                $(if [ -z $XHTTP_PATH ]; then
-                  echo "\"flow\": \"xtls-rprx-vision\""
-                else
-                  echo "\"flow\": \"\""
-                fi)
-              }
-            ]
-          }
-        ]
+        "address": "$SERVER_ADDRESS",
+        "port": $SERVER_PORT,
+        "id": "$USER_ID",
+        "encryption": "$VLESS_ENCRYPTION",
+        $(if [ -z $XHTTP_PATH ]; then
+          echo "\"flow\": \"xtls-rprx-vision\""
+        else
+          echo "\"flow\": \"\""
+        fi)
       },
       "streamSettings": {
         $(if [ -z $XHTTP_PATH ]; then
